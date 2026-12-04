@@ -24,9 +24,9 @@ I aim to become the best software engineer.
 
 In addition to my academic pursuits, I am a serial hobbyist and enjoy exploring new ideas in the fields of science. I am also an avid hiker and like to explore different adventure sports.
 
- -->
-- 👨‍💻 Website: [https://sanket3122.github.io/](https://sanket3122.github.io/)
 
+- 👨‍💻 Website: [https://sanket3122.github.io/](https://sanket3122.github.io/)
+ -->
 - 📝 Blog (I don't write often): [https://medium.com/@sanketbendale25](https://medium.com/@sanketbendale25)
 
 - 📫 Linkedin: [https://www.linkedin.com/in/sanket-bendale-502989167/](https://www.linkedin.com/in/sanket-bendale-502989167/)
@@ -62,7 +62,7 @@ In addition to my academic pursuits, I am a serial hobbyist and enjoy exploring 
 
 **DevOps and Tools:** Docker, Terraform, Ansible, CI and CD with Azure DevOps, Git, Linux
 
---->
+
 ## 🔖 Certifications:
 * [AWS Certified Cloud Practitioner](https://drive.google.com/file/d/1bdkiKIQBAgcMw2-Q_7YSlZUlEdCCgLGs/view?usp=drive_link)
 * [Microsoft AZ‑104](https://learn.microsoft.com/api/credentials/share/en-us/SanketBendale-4586/C4AFA7B4C802B376?sharingId=42E094DCC98769EE)
@@ -70,7 +70,7 @@ In addition to my academic pursuits, I am a serial hobbyist and enjoy exploring 
 * [Microsoft AI‑Fundamental](https://drive.google.com/file/d/1gY1HDNbLFGavqC6MTo3tLglE-X_On_O0/view?usp=sharing)
 * [Google Cloud Associate Cloud Engineer](https://drive.google.com/file/d/1xgSjbgqwLtBzNwXK3C6-PdHoAXwrCOEK/view?usp=drive_link)
 * [MongoDB SI Architect](https://drive.google.com/file/d/1Z0PAjWEtlrnVI5C7S9-bDmT3UmSg14LO/view?usp=sharing)
-
+--->
 <!--
 ---
 ## 🚀 Featured Projects
